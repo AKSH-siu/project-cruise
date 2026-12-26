@@ -1,5 +1,5 @@
 /* PROJECT CRUISE Service Worker — network-first HTML/version, versioned asset cache */
-const CACHE_NAME = 'project-cruise-2026.12.26-1930';
+const CACHE_NAME = 'project-cruise-2026.12.26-1944';
 const CORE = ['./', './index.html', './manifest.webmanifest', './version.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
