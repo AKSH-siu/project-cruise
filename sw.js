@@ -1,5 +1,5 @@
 /* PROJECT CRUISE Service Worker — strict version-busted updates for iPhone Safari PWA */
-const CACHE_NAME = 'project-cruise-2026.12.27-1647';
+const CACHE_NAME = 'project-cruise-2026.12.27-1749';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -51,6 +51,6 @@ self.addEventListener('fetch', (event) => {
         caches.open(CACHE_NAME).then((c) => c.put(event.request, copy));
       }
       return res;
-    }))
+    }).catch(() => cached))
   );
 });
