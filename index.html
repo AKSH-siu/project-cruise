@@ -135,9 +135,9 @@ body {
 			<div id="status-notice"></div>
 		</div>
 
-		<script src="index.js?v=2026.12.27-1309"></script>
+		<script src="index.js?v=2026.12.27-1647"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":20392976,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":20393168,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
@@ -247,7 +247,7 @@ const engine = new Engine(GODOT_CONFIG);
   <div style="font-size:20px;font-weight:600;letter-spacing:0.06em;">ROTATE TO LANDSCAPE</div>
   <div style="font-size:13px;opacity:0.72;margin-top:8px;">Project Cruise plays best in landscape on iPhone.</div>
 </div>
-<div id="pc-version">v2026.12.27-1309</div>
+<div id="pc-version">v2026.12.27-1647</div>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
@@ -269,7 +269,7 @@ setInterval(() => {
   fetch('./version.json?t=' + Date.now(), { cache: 'no-store' })
     .then(r => r.ok ? r.json() : null)
     .then(data => {
-      if (data && data.version && data.version !== '2026.12.27-1309') {
+      if (data && data.version && data.version !== '2026.12.27-1647') {
         if (confirm('A new update of Project Cruise (' + data.version + ') is ready. Reload now?')) {
           window.location.reload();
         }
